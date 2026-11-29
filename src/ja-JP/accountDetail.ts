@@ -37,6 +37,7 @@ export default {
   classicArm: '標準の腕',
   slimArm: '細い腕',
   resetSkin: 'スキンをリセット',
+  skinLibrary: 'スキンライブラリ',
   goToSkinSite: 'スキンサイトへ',
   deleteAccount: 'アカウントを削除',
 } as const
