@@ -403,6 +403,7 @@ export default {
     emptyOnline: '这个来源暂时没有皮肤',
     loadFailed: '加载失败，请重试',
     saved: '已存入皮肤库',
+    syncedFromAccounts: '已从账户列表导入 {count} 个皮肤',
     saveFailed: '保存失败',
     applied: '皮肤已应用',
     applyFailed: '应用失败',

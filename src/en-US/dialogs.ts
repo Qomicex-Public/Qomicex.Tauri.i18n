@@ -403,6 +403,7 @@ export default {
     emptyOnline: 'No skins from this source right now',
     loadFailed: 'Failed to load. Try again.',
     saved: 'Saved to skin library',
+    syncedFromAccounts: 'Imported {count} skin(s) from your accounts',
     saveFailed: 'Save failed',
     applied: 'Skin applied',
     applyFailed: 'Failed to apply skin',

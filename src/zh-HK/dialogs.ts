@@ -410,6 +410,7 @@ export default {
     emptyOnline: '這個來源暫時沒有皮膚',
     loadFailed: '載入失敗，請重試',
     saved: '已存入皮膚庫',
+    syncedFromAccounts: '已從帳戶列表匯入 {count} 個皮膚',
     saveFailed: '儲存失敗',
     applied: '皮膚已套用',
     applyFailed: '套用失敗',

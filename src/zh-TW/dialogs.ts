@@ -410,6 +410,7 @@ export default {
     emptyOnline: '這個來源暫時沒有外觀',
     loadFailed: '載入失敗，請重試',
     saved: '已存入外觀庫',
+    syncedFromAccounts: '已從帳號列表匯入 {count} 個外觀',
     saveFailed: '儲存失敗',
     applied: '外觀已套用',
     applyFailed: '套用失敗',

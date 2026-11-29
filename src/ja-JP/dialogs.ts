@@ -410,6 +410,7 @@ export default {
     emptyOnline: 'このソースのスキンはまだありません',
     loadFailed: '読み込みに失敗しました。再試行してください。',
     saved: 'スキンライブラリに保存しました',
+    syncedFromAccounts: 'アカウントから {count} 件のスキンを読み込みました',
     saveFailed: '保存に失敗しました',
     applied: 'スキンを適用しました',
     applyFailed: 'スキンの適用に失敗しました',
