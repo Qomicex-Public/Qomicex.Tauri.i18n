@@ -37,6 +37,7 @@ export default {
   classicArm: 'Классические руки',
   slimArm: 'Стройные руки',
   resetSkin: 'Сбросить скин',
+  skinLibrary: 'Библиотека скинов',
   goToSkinSite: 'Перейти на сайт скинов',
   deleteAccount: 'Удалить аккаунт',
 } as const

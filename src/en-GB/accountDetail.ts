@@ -37,6 +37,7 @@ export default {
   classicArm: 'Classic arms',
   slimArm: 'Slim arms',
   resetSkin: 'Reset skin',
+  skinLibrary: 'Skin library',
   goToSkinSite: 'Go to skin site',
   deleteAccount: 'Delete account',
 } as const

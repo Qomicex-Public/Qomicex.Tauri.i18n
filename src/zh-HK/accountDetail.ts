@@ -37,6 +37,7 @@ export default {
   classicArm: '經典手臂',
   slimArm: '纖幼手臂',
   resetSkin: '重設皮膚',
+  skinLibrary: '皮膚庫',
   goToSkinSite: '前往皮膚站',
   deleteAccount: '刪除帳戶',
 } as const
