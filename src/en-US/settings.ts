@@ -584,6 +584,7 @@ export default {
       restoreConfirm: 'The snapshot from {time} will be written back to this machine: it replaces the settings, the instance list, the favourites, and **every** world inside that snapshot (including instances that no longer have save sync enabled). The current content is backed up first and restored if anything fails. Continue?',
       restoreDone: 'Restored {count} files',
       restoreDoneWithWarnings: 'Restored {count} files; some items were skipped',
+      refreshListFailed: 'Could not refresh the instance list; refresh it manually',
     },
     runNow: 'Sync now',
     stage: {

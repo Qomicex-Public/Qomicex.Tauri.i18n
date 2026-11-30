@@ -584,6 +584,7 @@ export default {
       restoreConfirm: '将把 {time} 的快照写回本机：覆盖设置、实例列表、收藏夹，以及该快照里的**全部**存档（包括当前未勾选同步的实例）。写入前会自动备份当前内容，失败时回滚。确定继续吗？',
       restoreDone: '已恢复 {count} 个文件',
       restoreDoneWithWarnings: '已恢复 {count} 个文件，部分项目被跳过',
+      refreshListFailed: '实例列表刷新失败，请手动刷新',
     },
     runNow: '立即同步',
     stage: {

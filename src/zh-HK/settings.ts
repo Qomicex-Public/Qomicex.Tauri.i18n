@@ -585,6 +585,7 @@ export default {
       restoreConfirm: '將把 {time} 的快照寫回本機：覆蓋設定、實例清單、收藏夾，以及該快照裡的**全部**存檔（包含目前未勾選同步的實例）。寫入前會自動備份目前內容，失敗時回滾。確定繼續嗎？',
       restoreDone: '已還原 {count} 個檔案',
       restoreDoneWithWarnings: '已還原 {count} 個檔案，部分項目被跳過',
+      refreshListFailed: '實例清單重新整理失敗，請手動重新整理',
     },
     runNow: '立即同步',
     stage: {
