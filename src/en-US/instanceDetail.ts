@@ -335,6 +335,9 @@ export default {
   settingsTab: {
     instanceName: 'Instance name',
     instanceIcon: 'Instance icon',
+    defaultIcon: 'Default icon',
+    customIcon: 'Custom icon',
+    iconTooLarge: 'Image too large (max 2 MB)',
     gameVersion: 'Game version',
     javaRuntime: 'Java runtime',
     autoSelect: 'Auto select',

@@ -335,6 +335,9 @@ export default {
   settingsTab: {
     instanceName: 'Название экземпляра',
     instanceIcon: 'Иконка экземпляра',
+    defaultIcon: 'Иконка по умолчанию',
+    customIcon: 'Своя иконка',
+    iconTooLarge: 'Изображение слишком большое (макс. 2 МБ)',
     gameVersion: 'Версия игры',
     javaRuntime: 'Среда выполнения Java',
     autoSelect: 'Автовыбор',

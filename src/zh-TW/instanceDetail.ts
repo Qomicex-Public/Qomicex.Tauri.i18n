@@ -335,6 +335,9 @@ export default {
   settingsTab: {
     instanceName: '實例名稱',
     instanceIcon: '實例圖示',
+    defaultIcon: '預設圖示',
+    customIcon: '自訂圖示',
+    iconTooLarge: '圖片過大（最大 2 MB）',
     gameVersion: '遊戲版本',
     javaRuntime: 'Java 執行環境',
     autoSelect: '自動選擇',
