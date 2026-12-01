@@ -139,6 +139,8 @@ export default {
   noMatch: '一致するバージョンがありません',
   noVersionDetected: 'このディレクトリに Minecraft バージョンは検出されませんでした',
   needVersionsFolder: 'ディレクトリに versions/ フォルダーがあることを確認してください',
+  scanFailed: 'バージョンフォルダーのスキャンに失敗しました',
+  rescan: '再スキャン',
   available: '利用可能',
   unavailable: '利用不可',
   launch: '起動',

@@ -139,6 +139,8 @@ export default {
   noMatch: 'Нет подходящих версий',
   noVersionDetected: 'В этом каталоге не обнаружено ни одной версии Minecraft',
   needVersionsFolder: 'Убедитесь, что в каталоге есть папка versions/',
+  scanFailed: 'Не удалось просканировать папку версий',
+  rescan: 'Сканировать снова',
   available: 'Доступна',
   unavailable: 'Недоступна',
   launch: 'Запуск',

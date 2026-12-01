@@ -139,6 +139,8 @@ export default {
   noMatch: '没有匹配的版本',
   noVersionDetected: '该目录下未检测到任何 Minecraft 版本',
   needVersionsFolder: '请确认目录下存在 versions/ 文件夹',
+  scanFailed: '扫描版本目录失败',
+  rescan: '重新扫描',
   available: '可用',
   unavailable: '不可用',
   launch: '启动',
