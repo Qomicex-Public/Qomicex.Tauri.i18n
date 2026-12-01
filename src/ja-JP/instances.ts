@@ -141,6 +141,7 @@ export default {
   needVersionsFolder: 'ディレクトリに versions/ フォルダーがあることを確認してください',
   scanFailed: 'バージョンフォルダーのスキャンに失敗しました',
   rescan: '再スキャン',
+  remoteVersionsFailed: 'バージョン一覧の取得に失敗しました',
   available: '利用可能',
   unavailable: '利用不可',
   launch: '起動',

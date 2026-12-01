@@ -141,6 +141,7 @@ export default {
   needVersionsFolder: 'Please make sure a versions/ folder exists in the directory',
   scanFailed: 'Failed to scan the versions folder',
   rescan: 'Rescan',
+  remoteVersionsFailed: 'Failed to load the version list',
   available: 'Available',
   unavailable: 'Unavailable',
   launch: 'Launch',

@@ -141,6 +141,7 @@ export default {
   needVersionsFolder: '請確認目錄下存在 versions/ 資料夾',
   scanFailed: '掃描版本目錄失敗',
   rescan: '重新掃描',
+  remoteVersionsFailed: '取得版本列表失敗',
   available: '可用',
   unavailable: '不可用',
   launch: '啟動',

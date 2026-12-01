@@ -141,6 +141,7 @@ export default {
   needVersionsFolder: '请确认目录下存在 versions/ 文件夹',
   scanFailed: '扫描版本目录失败',
   rescan: '重新扫描',
+  remoteVersionsFailed: '获取版本列表失败',
   available: '可用',
   unavailable: '不可用',
   launch: '启动',

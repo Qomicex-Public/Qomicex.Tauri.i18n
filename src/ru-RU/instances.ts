@@ -141,6 +141,7 @@ export default {
   needVersionsFolder: 'Убедитесь, что в каталоге есть папка versions/',
   scanFailed: 'Не удалось просканировать папку версий',
   rescan: 'Сканировать снова',
+  remoteVersionsFailed: 'Не удалось загрузить список версий',
   available: 'Доступна',
   unavailable: 'Недоступна',
   launch: 'Запуск',
