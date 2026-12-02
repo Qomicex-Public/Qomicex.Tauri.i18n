@@ -51,6 +51,12 @@ export default {
     empty: '暫無存檔',
     type: '存檔',
     loadFailed: '載入存檔失敗: {error}',
+    syncNoProvider: '未設定同步目標',
+    syncOff: '存檔未同步',
+    syncOffHint: '本實例的存檔未參與雲端同步，可在設定 → 同步與雲端中勾選',
+    syncOn: '存檔同步中',
+    syncOnHint: '本實例的存檔已納入雲端同步，可在設定 → 同步與雲端中調整',
+    syncLast: '上次 {time}',
   },
   saveSettings: {
     title: '存檔設定',
