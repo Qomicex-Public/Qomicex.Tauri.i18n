@@ -51,6 +51,12 @@ export default {
     empty: 'No saves',
     type: 'saves',
     loadFailed: 'Failed to load saves: {error}',
+    syncNoProvider: 'No sync target configured',
+    syncOff: 'Saves not synced',
+    syncOffHint: 'Saves of this instance are not in cloud sync. Enable them in Settings → Sync & Cloud.',
+    syncOn: 'Saves syncing',
+    syncOnHint: 'Saves of this instance are in cloud sync. Adjust them in Settings → Sync & Cloud.',
+    syncLast: 'Last {time}',
   },
   saveSettings: {
     title: 'Save Settings',

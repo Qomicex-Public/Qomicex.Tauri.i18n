@@ -51,6 +51,12 @@ export default {
     empty: 'ワールドがありません',
     type: 'ワールド',
     loadFailed: 'セーブデータの読み込みに失敗しました: {error}',
+    syncNoProvider: '同期先が未設定です',
+    syncOff: 'ワールド未同期',
+    syncOffHint: 'このインスタンスのワールドはクラウド同期に含まれていません。設定 → 同期とクラウドで有効にできます。',
+    syncOn: 'ワールド同期中',
+    syncOnHint: 'このインスタンスのワールドはクラウド同期に含まれています。設定 → 同期とクラウドで変更できます。',
+    syncLast: '前回 {time}',
   },
   saveSettings: {
     title: 'ワールド設定',
