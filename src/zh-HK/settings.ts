@@ -541,6 +541,9 @@ export default {
       moveUp: '上移',
       moveDown: '下移',
       secretShort: '憑證',
+      urlInvalid: '請填寫完整的 WebDAV 位址（https://主機/路徑）',
+      urlHasCredentials: '位址裡不要內嵌使用者名稱或密碼，請在下方帳號欄位填寫',
+      urlPlaintext: 'http 位址會以明文傳輸憑證，請改用 https',
     },
     kind: {
       local: '本機目錄',
@@ -596,6 +599,7 @@ export default {
       deselectGroup: '取消該版本全部實例',
       groupToggle: '切換該版本選擇',
       hidden: '已隱藏',
+      hiddenSelected: '{count} 個已選實例被目前篩選隱藏',
     },
     snapshots: {
       section: '歷史快照',

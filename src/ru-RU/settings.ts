@@ -541,6 +541,9 @@ export default {
       moveUp: 'Выше',
       moveDown: 'Ниже',
       secretShort: 'учётные данные',
+      urlInvalid: 'Укажите полный адрес WebDAV (https://хост/путь)',
+      urlHasCredentials: 'Не встраивайте логин или пароль в адрес — заполните поля ниже',
+      urlPlaintext: 'По http учётные данные передаются открыто; используйте https',
     },
     kind: {
       local: 'Локальная папка',
@@ -596,6 +599,7 @@ export default {
       deselectGroup: 'Снять выбор со всех сборок этой версии',
       groupToggle: 'Переключить выбор этой версии',
       hidden: 'Скрыта',
+      hiddenSelected: 'Скрыто текущим фильтром выбранных сборок: {count}',
     },
     snapshots: {
       section: 'История снимков',

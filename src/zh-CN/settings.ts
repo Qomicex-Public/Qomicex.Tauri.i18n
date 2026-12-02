@@ -540,6 +540,9 @@ export default {
       moveUp: '上移',
       moveDown: '下移',
       secretShort: '凭据',
+      urlInvalid: '请填写完整的 WebDAV 地址（https://主机/路径）',
+      urlHasCredentials: '地址里不要内嵌用户名或密码，请在下方账号字段填写',
+      urlPlaintext: 'http 地址会以明文传输凭据，请改用 https',
     },
     kind: {
       local: '本地目录',
@@ -595,6 +598,7 @@ export default {
       deselectGroup: '取消该版本全部实例',
       groupToggle: '切换该版本选择',
       hidden: '已隐藏',
+      hiddenSelected: '{count} 个已选实例被当前筛选隐藏',
     },
     snapshots: {
       section: '历史快照',

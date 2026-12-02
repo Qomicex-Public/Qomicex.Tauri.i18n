@@ -541,6 +541,9 @@ export default {
       moveUp: 'Move up',
       moveDown: 'Move down',
       secretShort: 'credentials',
+      urlInvalid: 'Enter a full WebDAV address (https://host/path)',
+      urlHasCredentials: 'Do not embed a user name or password in the address; use the fields below',
+      urlPlaintext: 'An http address sends credentials in plain text; use https',
     },
     kind: {
       local: 'Local folder',
@@ -596,6 +599,7 @@ export default {
       deselectGroup: 'Clear every instance in this version',
       groupToggle: 'Toggle this version',
       hidden: 'Hidden',
+      hiddenSelected: '{count} selected instance(s) hidden by the current filter',
     },
     snapshots: {
       section: 'Snapshot history',

@@ -541,6 +541,9 @@ export default {
       moveUp: '上へ',
       moveDown: '下へ',
       secretShort: '認証情報',
+      urlInvalid: 'WebDAV アドレスを完全な形で入力してください（https://ホスト/パス）',
+      urlHasCredentials: 'アドレスにユーザー名やパスワードを含めず、下の欄に入力してください',
+      urlPlaintext: 'http は認証情報が平文で送信されます。https を使用してください',
     },
     kind: {
       local: 'ローカルフォルダ',
@@ -596,6 +599,7 @@ export default {
       deselectGroup: 'このバージョンの全インスタンスを解除',
       groupToggle: 'このバージョンの選択を切り替え',
       hidden: '非表示',
+      hiddenSelected: '選択済みの {count} 件が現在の絞り込みで非表示です',
     },
     snapshots: {
       section: 'スナップショット履歴',
