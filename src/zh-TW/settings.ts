@@ -44,6 +44,7 @@ export default {
   },
   saved: '設定已儲存',
   appearance: {
+    videoUnsupported: '目前系統缺少影片解碼器（GStreamer 外掛），無法播放影片背景',
     title: '介面',
     language: '介面語言',
     followSystem: '跟隨系統',

@@ -44,6 +44,7 @@ export default {
   },
   saved: 'Settings saved',
   appearance: {
+    videoUnsupported: 'No video decoder available (GStreamer plugins missing); video backgrounds are unavailable',
     title: 'Interface',
     language: 'Language',
     followSystem: 'Follow system',

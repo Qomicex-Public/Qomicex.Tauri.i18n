@@ -44,6 +44,7 @@ export default {
   },
   saved: '設定を保存しました',
   appearance: {
+    videoUnsupported: '動画デコーダーが見つかりません（GStreamer プラグイン未導入）。動画背景は使用できません',
     title: '外観',
     language: '表示言語',
     followSystem: 'システムに合わせる',

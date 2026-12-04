@@ -44,6 +44,7 @@ export default {
   },
   saved: 'Настройки сохранены',
   appearance: {
+    videoUnsupported: 'Не найден декодер видео (нет плагинов GStreamer) — видеофон недоступен',
     title: 'Интерфейс',
     language: 'Язык интерфейса',
     followSystem: 'Как в системе',

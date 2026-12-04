@@ -44,6 +44,7 @@ export default {
   },
   saved: '设置已保存',
   appearance: {
+    videoUnsupported: '当前系统缺少视频解码器（GStreamer 插件），无法播放视频背景',
     title: '界面',
     language: '界面语言',
     followSystem: '跟随系统',
