@@ -44,6 +44,11 @@ export default {
   },
   saved: 'Settings saved',
   appearance: {
+    sidebarOrder: 'Sidebar order',
+    sidebarOrderDesc: 'Drag to reorder navigation items. Plugin entries appear at the end of the list.',
+    sidebarOrderReset: 'Reset',
+    sidebarOrderMoveUp: 'Move up',
+    sidebarOrderMoveDown: 'Move down',
     videoUnsupported: 'No video decoder available (GStreamer plugins missing); video backgrounds are unavailable',
     title: 'Interface',
     language: 'Language',

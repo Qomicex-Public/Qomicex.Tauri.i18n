@@ -44,6 +44,11 @@ export default {
   },
   saved: 'Настройки сохранены',
   appearance: {
+    sidebarOrder: 'Порядок боковой панели',
+    sidebarOrderDesc: 'Перетащите, чтобы изменить порядок навигации. Пункты плагинов добавляются в конец списка.',
+    sidebarOrderReset: 'Сбросить',
+    sidebarOrderMoveUp: 'Выше',
+    sidebarOrderMoveDown: 'Ниже',
     videoUnsupported: 'Не найден декодер видео (нет плагинов GStreamer) — видеофон недоступен',
     title: 'Интерфейс',
     language: 'Язык интерфейса',

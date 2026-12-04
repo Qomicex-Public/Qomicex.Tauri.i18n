@@ -44,6 +44,11 @@ export default {
   },
   saved: '設定を保存しました',
   appearance: {
+    sidebarOrder: 'サイドバーの順序',
+    sidebarOrderDesc: 'ドラッグしてナビゲーション項目を並べ替えます。プラグインの項目はリストの末尾に表示されます。',
+    sidebarOrderReset: '既定に戻す',
+    sidebarOrderMoveUp: '上へ',
+    sidebarOrderMoveDown: '下へ',
     videoUnsupported: '動画デコーダーが見つかりません（GStreamer プラグイン未導入）。動画背景は使用できません',
     title: '外観',
     language: '表示言語',
