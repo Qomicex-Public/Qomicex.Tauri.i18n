@@ -49,6 +49,7 @@ export default {
     sidebarOrderReset: '既定に戻す',
     sidebarOrderMoveUp: '上へ',
     sidebarOrderMoveDown: '下へ',
+    sidebarOrderSaveFailed: '順序を保存できませんでした。再読み込み後に既定へ戻る可能性があります。',
     videoUnsupported: '動画デコーダーが見つかりません（GStreamer プラグイン未導入）。動画背景は使用できません',
     title: '外観',
     language: '表示言語',

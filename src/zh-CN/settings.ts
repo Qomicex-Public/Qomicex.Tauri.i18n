@@ -49,6 +49,7 @@ export default {
     sidebarOrderReset: '恢复默认',
     sidebarOrderMoveUp: '上移',
     sidebarOrderMoveDown: '下移',
+    sidebarOrderSaveFailed: '顺序保存失败，刷新后可能恢复默认。',
     videoUnsupported: '当前系统缺少视频解码器（GStreamer 插件），无法播放视频背景',
     title: '界面',
     language: '界面语言',

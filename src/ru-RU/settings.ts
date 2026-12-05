@@ -49,6 +49,7 @@ export default {
     sidebarOrderReset: 'Сбросить',
     sidebarOrderMoveUp: 'Выше',
     sidebarOrderMoveDown: 'Ниже',
+    sidebarOrderSaveFailed: 'Не удалось сохранить порядок; после перезагрузки он может сброситься.',
     videoUnsupported: 'Не найден декодер видео (нет плагинов GStreamer) — видеофон недоступен',
     title: 'Интерфейс',
     language: 'Язык интерфейса',
