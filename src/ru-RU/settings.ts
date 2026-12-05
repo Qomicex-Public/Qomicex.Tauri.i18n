@@ -45,7 +45,7 @@ export default {
   saved: 'Настройки сохранены',
   appearance: {
     sidebarOrder: 'Порядок боковой панели',
-    sidebarOrderDesc: 'Перетащите, чтобы изменить порядок навигации. Пункты плагинов добавляются в конец списка.',
+    sidebarOrderDesc: 'Перетащите, чтобы изменить порядок навигации. Пункты плагинов по умолчанию в конце, но их можно переместить.',
     sidebarOrderReset: 'Сбросить',
     sidebarOrderMoveUp: 'Выше',
     sidebarOrderMoveDown: 'Ниже',

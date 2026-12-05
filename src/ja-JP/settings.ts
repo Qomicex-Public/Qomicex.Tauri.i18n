@@ -45,7 +45,7 @@ export default {
   saved: '設定を保存しました',
   appearance: {
     sidebarOrder: 'サイドバーの順序',
-    sidebarOrderDesc: 'ドラッグしてナビゲーション項目を並べ替えます。プラグインの項目はリストの末尾に表示されます。',
+    sidebarOrderDesc: 'ドラッグしてナビゲーション項目を並べ替えます。プラグイン項目は既定で末尾に表示されますが、前に移動できます。',
     sidebarOrderReset: '既定に戻す',
     sidebarOrderMoveUp: '上へ',
     sidebarOrderMoveDown: '下へ',

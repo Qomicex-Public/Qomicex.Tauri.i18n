@@ -45,7 +45,7 @@ export default {
   saved: '設定已儲存',
   appearance: {
     sidebarOrder: '側邊欄順序',
-    sidebarOrderDesc: '拖動調整導覽項目順序；外掛入口會排在清單末尾。',
+    sidebarOrderDesc: '拖動調整導覽項目順序；外掛入口預設排在末尾，也可以拖到前面。',
     sidebarOrderReset: '恢復預設',
     sidebarOrderMoveUp: '上移',
     sidebarOrderMoveDown: '下移',

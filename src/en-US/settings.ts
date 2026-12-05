@@ -45,7 +45,7 @@ export default {
   saved: 'Settings saved',
   appearance: {
     sidebarOrder: 'Sidebar order',
-    sidebarOrderDesc: 'Drag to reorder navigation items. Plugin entries appear at the end of the list.',
+    sidebarOrderDesc: 'Drag to reorder navigation items. Plugin entries default to the end but can be moved anywhere.',
     sidebarOrderReset: 'Reset',
     sidebarOrderMoveUp: 'Move up',
     sidebarOrderMoveDown: 'Move down',
