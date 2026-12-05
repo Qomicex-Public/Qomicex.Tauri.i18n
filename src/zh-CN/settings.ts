@@ -44,6 +44,12 @@ export default {
   },
   saved: '设置已保存',
   appearance: {
+    sidebarOrder: '侧边栏顺序',
+    sidebarOrderDesc: '拖动调整导航项顺序；插件入口默认排在末尾，也可以拖到前面。',
+    sidebarOrderReset: '恢复默认',
+    sidebarOrderMoveUp: '上移',
+    sidebarOrderMoveDown: '下移',
+    sidebarOrderSaveFailed: '顺序保存失败，刷新后可能恢复默认。',
     videoUnsupported: '当前系统缺少视频解码器（GStreamer 插件），无法播放视频背景',
     title: '界面',
     language: '界面语言',

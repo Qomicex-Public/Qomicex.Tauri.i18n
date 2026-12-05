@@ -44,6 +44,12 @@ export default {
   },
   saved: '設定已儲存',
   appearance: {
+    sidebarOrder: '側邊欄順序',
+    sidebarOrderDesc: '拖動調整導覽項目順序；外掛入口預設排在末尾，也可以拖到前面。',
+    sidebarOrderReset: '恢復預設',
+    sidebarOrderMoveUp: '上移',
+    sidebarOrderMoveDown: '下移',
+    sidebarOrderSaveFailed: '順序儲存失敗，重新整理後可能恢復預設。',
     videoUnsupported: '目前系統缺少影片解碼器（GStreamer 外掛），無法播放影片背景',
     title: '介面',
     language: '介面語言',
