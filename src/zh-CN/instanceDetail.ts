@@ -52,10 +52,11 @@ export default {
     type: '存档',
     loadFailed: '加载存档失败: {error}',
     syncNoProvider: '未配置同步目标',
+    syncNoProviderHint: '还没有可用的同步目标，点击前往设置添加',
     syncOff: '存档未同步',
-    syncOffHint: '本实例的存档未参与云同步，可在设置 → 同步与云中勾选',
+    syncOffHint: '本实例的存档未参与云同步，点击前往设置勾选',
     syncOn: '存档同步中',
-    syncOnHint: '本实例的存档已纳入云同步，可在设置 → 同步与云中调整',
+    syncOnHint: '本实例的存档已纳入云同步，点击前往设置调整',
     syncLast: '上次 {time}',
   },
   saveSettings: {
