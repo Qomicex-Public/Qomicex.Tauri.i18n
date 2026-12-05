@@ -23,6 +23,7 @@ export default {
   translating: 'Translating...',
   collapseTranslation: 'Collapse translation',
   translateDescription: 'Translate description',
+  translateFailed: 'Translation failed, please try again later',
   translatedMark: 'Translated',
   unknownAuthor: 'Unknown author',
   categoryTags: 'Category tags',
