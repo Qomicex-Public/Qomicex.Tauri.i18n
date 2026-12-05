@@ -23,6 +23,7 @@ export default {
   translating: 'Перевод…',
   collapseTranslation: 'Скрыть перевод',
   translateDescription: 'Перевести описание',
+  translateFailed: 'Не удалось выполнить перевод, повторите попытку позже',
   translatedMark: 'пер.',
   unknownAuthor: 'Неизвестный автор',
   categoryTags: 'Теги категорий',

@@ -23,6 +23,7 @@ export default {
   translating: '翻译中...',
   collapseTranslation: '收起翻译',
   translateDescription: '翻译简介',
+  translateFailed: '翻译失败，请稍后重试',
   translatedMark: '译',
   unknownAuthor: '未知作者',
   categoryTags: '分类标签',
