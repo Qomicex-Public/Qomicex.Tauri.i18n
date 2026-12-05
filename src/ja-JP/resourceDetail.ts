@@ -23,6 +23,7 @@ export default {
   translating: '翻訳中...',
   collapseTranslation: '翻訳をたたむ',
   translateDescription: '概要を翻訳',
+  translateFailed: '翻訳に失敗しました。しばらくしてから再試行してください',
   translatedMark: '訳',
   unknownAuthor: '作者不明',
   categoryTags: 'カテゴリタグ',
