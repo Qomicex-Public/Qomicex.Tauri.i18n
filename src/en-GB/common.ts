@@ -64,4 +64,6 @@ export default {
   openInBrowser: 'Open in browser',
   copyFailed: 'Copy failed. Select the text and copy it manually.',
   openInBrowserFailed: 'Failed to open the browser',
+  compatModeNotice:
+    'The launcher is running in compatibility mode. UI rendering is slower; game performance is unaffected.',
 } as const

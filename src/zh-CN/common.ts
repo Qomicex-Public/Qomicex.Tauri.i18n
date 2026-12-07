@@ -64,4 +64,5 @@ export default {
   openInBrowser: '在浏览器打开',
   copyFailed: '复制失败，请手动选择文本复制',
   openInBrowserFailed: '打开浏览器失败',
+  compatModeNotice: '启动器正在以兼容模式运行，渲染性能有所下降（不影响游戏性能）',
 } as const
