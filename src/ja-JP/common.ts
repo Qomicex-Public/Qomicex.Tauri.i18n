@@ -64,4 +64,6 @@ export default {
   openInBrowser: 'ブラウザで開く',
   copyFailed: 'コピーに失敗しました。テキストを選択して手動でコピーしてください。',
   openInBrowserFailed: 'ブラウザを開けませんでした',
+  compatModeNotice:
+    'ランチャーは互換モードで実行中です。描画性能が低下します（ゲームのパフォーマンスには影響しません）。',
 } as const
