@@ -20,6 +20,7 @@ export default {
     downloadFailed: 'Download failed',
   },
   logs: {
+    exportDialogUnavailable: 'No save path was returned (the dialog may be unavailable). Export to the logs directory instead?',
     title: 'Log management',
     loadFailed: 'Failed to load log list',
     exportedTo: 'Exported to {dest}',

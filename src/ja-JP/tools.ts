@@ -20,6 +20,7 @@ export default {
     downloadFailed: 'ダウンロードに失敗しました',
   },
   logs: {
+    exportDialogUnavailable: '保存先を取得できませんでした（ダイアログが使用できない可能性があります）。ログディレクトリにエクスポートしますか？',
     title: 'ログ管理',
     loadFailed: 'ログ一覧の読み込みに失敗しました',
     exportedTo: '{dest} にエクスポートしました',

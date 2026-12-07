@@ -20,6 +20,7 @@ export default {
     downloadFailed: '下载失败',
   },
   logs: {
+    exportDialogUnavailable: '没有拿到保存路径（对话框可能不可用）。是否导出到日志目录？',
     title: '日志管理',
     loadFailed: '加载日志列表失败',
     exportedTo: '已导出到 {dest}',

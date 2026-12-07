@@ -20,6 +20,7 @@ export default {
     downloadFailed: '下載失敗',
   },
   logs: {
+    exportDialogUnavailable: '沒有取得儲存路徑（對話框可能無法使用）。是否匯出到日誌目錄？',
     title: '日誌管理',
     loadFailed: '載入日誌列表失敗',
     exportedTo: '已匯出到 {dest}',
