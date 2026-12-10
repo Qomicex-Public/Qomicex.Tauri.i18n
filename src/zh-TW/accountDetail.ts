@@ -14,6 +14,7 @@ export default {
   skinSavedTo: '面板已儲存到 {dest}',
   skinDownloaded: '面板已下載',
   skinDownloadFailed: '面板下載失敗',
+  skinLoadFailed: '面板預覽載入失敗',
   deleteAccountConfirm: '確定要刪除此帳號嗎？',
   loading: '載入中...',
   showNameTag: '顯示名稱標籤',

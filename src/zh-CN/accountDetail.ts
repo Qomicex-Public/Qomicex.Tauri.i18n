@@ -14,6 +14,7 @@ export default {
   skinSavedTo: '皮肤已保存到 {dest}',
   skinDownloaded: '皮肤已下载',
   skinDownloadFailed: '皮肤下载失败',
+  skinLoadFailed: '皮肤预览加载失败',
   deleteAccountConfirm: '确定要删除此账户吗？',
   loading: '加载中...',
   showNameTag: '显示名称标签',

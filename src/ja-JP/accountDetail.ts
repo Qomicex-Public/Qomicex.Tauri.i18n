@@ -14,6 +14,7 @@ export default {
   skinSavedTo: 'スキンを {dest} に保存しました',
   skinDownloaded: 'スキンをダウンロードしました',
   skinDownloadFailed: 'スキンのダウンロードに失敗しました',
+  skinLoadFailed: 'スキンプレビューの読み込みに失敗しました',
   deleteAccountConfirm: 'このアカウントを削除しますか？',
   loading: '読み込み中...',
   showNameTag: 'ネームタグを表示',

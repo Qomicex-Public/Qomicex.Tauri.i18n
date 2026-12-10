@@ -14,6 +14,7 @@ export default {
   skinSavedTo: 'Скин сохранён в {dest}',
   skinDownloaded: 'Скин скачан',
   skinDownloadFailed: 'Не удалось скачать скин',
+  skinLoadFailed: 'Не удалось загрузить предпросмотр скина',
   deleteAccountConfirm: 'Удалить этот аккаунт?',
   loading: 'Загрузка…',
   showNameTag: 'Показывать метку имени',
