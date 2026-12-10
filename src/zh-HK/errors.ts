@@ -6,6 +6,7 @@ export default {
   notFound: '請求的資源不存在',
   forbidden: '沒有權限執行此操作',
   modFileInUse: '檔案正被其它程式佔用，請先關閉遊戲再試',
+  shaderpackFileInUse: '光影包正被其它程式佔用，請先關閉遊戲後再刪除',
   badRequest: '請求參數有誤',
   internalError: '伺服器內部錯誤',
   upstreamError: '上游服務請求失敗',
