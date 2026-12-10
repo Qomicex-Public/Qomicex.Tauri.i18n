@@ -14,6 +14,7 @@ export default {
   skinSavedTo: 'Skin saved to {dest}',
   skinDownloaded: 'Skin downloaded',
   skinDownloadFailed: 'Skin download failed',
+  skinLoadFailed: 'Failed to load skin preview',
   deleteAccountConfirm: 'Delete this account?',
   loading: 'Loading...',
   showNameTag: 'Show name tag',

@@ -14,6 +14,7 @@ export default {
   skinSavedTo: '皮膚已儲存到 {dest}',
   skinDownloaded: '皮膚已下載',
   skinDownloadFailed: '皮膚下載失敗',
+  skinLoadFailed: '皮膚預覽載入失敗',
   deleteAccountConfirm: '確定要刪除此帳戶嗎？',
   loading: '載入中...',
   showNameTag: '顯示名稱標籤',
