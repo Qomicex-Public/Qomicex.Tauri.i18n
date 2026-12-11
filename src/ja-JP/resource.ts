@@ -94,6 +94,13 @@ export default {
       deleteBodyEmpty: '「{name}」にお気に入りはありません。削除すると元に戻せません。',
       deleted: 'フォルダを削除しました（お気に入り {count} 件を外しました）',
     },
+    folderPick: {
+      default: 'デフォルトフォルダ（未分類）',
+      create: '新しいフォルダ…',
+      addedTo: 'フォルダ「{name}」に追加しました',
+      moved: 'フォルダ「{name}」に移動しました',
+      unfiled: 'デフォルトフォルダ（未分類）に移動しました',
+    },
     note: {
       label: 'メモ',
       placeholder: '用途やバージョン要件などを記録',

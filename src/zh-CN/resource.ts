@@ -92,6 +92,13 @@ export default {
       deleteBodyEmpty: '「{name}」中没有收藏，删除后不可撤销。',
       deleted: '已删除收藏夹（{count} 个收藏已移出）',
     },
+    folderPick: {
+      default: '默认收藏夹（不分组）',
+      create: '新建收藏夹…',
+      addedTo: '已收藏到「{name}」',
+      moved: '已移入收藏夹「{name}」',
+      unfiled: '已移入默认收藏夹（不分组）',
+    },
     note: {
       label: '备注',
       placeholder: '记录用途、版本要求等',
