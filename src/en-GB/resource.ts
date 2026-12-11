@@ -94,6 +94,13 @@ export default {
       deleteBodyEmpty: '"{name}" has no favourites. Deleting it cannot be undone.',
       deleted: 'Deleted folder ({count} favourites moved out)',
     },
+    folderPick: {
+      default: 'Default folder (unfiled)',
+      create: 'New folder…',
+      addedTo: 'Added to folder "{name}"',
+      moved: 'Moved to folder "{name}"',
+      unfiled: 'Moved to the default folder (unfiled)',
+    },
     note: {
       label: 'Note',
       placeholder: 'Record usage, version requirements, etc.',
