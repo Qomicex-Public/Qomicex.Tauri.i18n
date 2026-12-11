@@ -60,5 +60,6 @@ export default {
     processManage: '管理常駐程序（啟動/輸入/終止）',
     dialogOpen: '開啟檔案/目錄選擇對話框',
     hookRegister: '鉤住啟動器方法（修改參數/結果、阻止執行）',
+    backgroundRun: '在背景常駐並按間隔執行任務',
   },
 } as const
