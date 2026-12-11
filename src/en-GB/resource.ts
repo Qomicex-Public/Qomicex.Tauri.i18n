@@ -100,6 +100,7 @@ export default {
       addedTo: 'Added to folder "{name}"',
       moved: 'Moved to folder "{name}"',
       unfiled: 'Moved to the default folder (unfiled)',
+      loadFailed: 'Could not load folders',
     },
     note: {
       label: 'Note',

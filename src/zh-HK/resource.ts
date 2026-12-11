@@ -98,6 +98,7 @@ export default {
       addedTo: '已收藏到「{name}」',
       moved: '已移入收藏夾「{name}」',
       unfiled: '已移入預設收藏夾（不分組）',
+      loadFailed: '收藏夾載入失敗',
     },
     note: {
       label: '備註',

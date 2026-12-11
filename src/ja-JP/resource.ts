@@ -100,6 +100,7 @@ export default {
       addedTo: 'フォルダ「{name}」に追加しました',
       moved: 'フォルダ「{name}」に移動しました',
       unfiled: 'デフォルトフォルダ（未分類）に移動しました',
+      loadFailed: 'フォルダを読み込めませんでした',
     },
     note: {
       label: 'メモ',
