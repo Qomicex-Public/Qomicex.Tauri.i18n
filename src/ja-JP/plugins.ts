@@ -60,5 +60,6 @@ export default {
     processManage: '常駐プロセスの管理（起動/入力/終了）',
     dialogOpen: 'ファイル/フォルダー選択ダイアログを開く',
     hookRegister: 'ランチャーのメソッドをフックする（引数・結果の変更、実行の阻止）',
+    backgroundRun: 'バックグラウンドで常駐し、一定間隔でタスクを実行',
   },
 } as const

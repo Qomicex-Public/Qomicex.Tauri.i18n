@@ -60,5 +60,6 @@ export default {
     processManage: '管理常驻进程（启动/输入/终止）',
     dialogOpen: '打开文件/目录选择对话框',
     hookRegister: '钩住启动器方法（修改参数/结果、阻止执行）',
+    backgroundRun: '在后台常驻并按间隔执行任务',
   },
 } as const

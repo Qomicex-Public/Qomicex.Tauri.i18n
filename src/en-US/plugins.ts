@@ -60,5 +60,6 @@ export default {
     processManage: 'Manage resident processes (spawn/stdin/kill)',
     dialogOpen: 'Open file/directory picker dialogs',
     hookRegister: 'Intercept launcher methods (modify args/result, prevent execution)',
+    backgroundRun: 'Keep running in the background and execute tasks at intervals',
   },
 } as const
