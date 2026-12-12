@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Qomicex Public
+﻿// Copyright (c) 2026 Qomicex Public
 // SPDX-License-Identifier: MIT
 
 export default {
@@ -15,6 +15,7 @@ export default {
   previewNext: 'Следующая: {name} ({date})',
   anniversaryTitle: 'С годовщиной',
   anniversaryDesc: 'Оглянитесь на свой игровой год',
+  countdownLabel: 'До 1-й годовщины',
   overrideConfirm:
     'Праздничные темы перекрывают ваши пользовательские цвета и автоматически восстанавливают их после окончания праздника. Продолжить?',
   names: {

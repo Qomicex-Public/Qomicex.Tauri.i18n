@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Qomicex Public
+﻿// Copyright (c) 2026 Qomicex Public
 // SPDX-License-Identifier: MIT
 
 export default {
@@ -15,6 +15,7 @@ export default {
   previewNext: 'Next: {name} ({date})',
   anniversaryTitle: 'Happy Anniversary',
   anniversaryDesc: 'Look back at your year in gaming',
+  countdownLabel: '1st anniversary in',
   overrideConfirm:
     'Festival themes override your custom colours and restore them automatically after the festival ends. Continue?',
   names: {

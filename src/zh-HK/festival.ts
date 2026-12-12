@@ -16,6 +16,7 @@ export default {
   overrideConfirm: '節日主題會覆蓋你嘅自訂配色，節日結束後自動恢復。是否繼續？',
   anniversaryTitle: '週年快樂',
   anniversaryDesc: '睇下呢一年嘅遊戲時光',
+  countdownLabel: '距離一週年',
   names: {
     'anniversary-1': '一週年',
     'new-year': '元旦',

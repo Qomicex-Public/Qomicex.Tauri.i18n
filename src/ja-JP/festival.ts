@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Qomicex Public
+﻿// Copyright (c) 2026 Qomicex Public
 // SPDX-License-Identifier: MIT
 
 export default {
@@ -15,6 +15,7 @@ export default {
   previewNext: '次回：{name}（{date}）',
   anniversaryTitle: '周年おめでとう',
   anniversaryDesc: 'この1年のゲームプレイを振り返る',
+  countdownLabel: '1周年まで',
   overrideConfirm:
     '祝日テーマはカスタム配色を上書きし、祝日終了後に自動的に復元します。続行しますか？',
   names: {

@@ -16,6 +16,7 @@ export default {
   overrideConfirm: '节日主题会覆盖你的自定义配色，节日结束后自动恢复。是否继续？',
   anniversaryTitle: '周年快乐',
   anniversaryDesc: '看看这一年的游戏时光',
+  countdownLabel: '距离一周年',
   names: {
     'anniversary-1': '一周年',
     'new-year': '元旦',
