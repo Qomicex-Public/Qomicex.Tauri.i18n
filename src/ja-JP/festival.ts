@@ -13,6 +13,8 @@ export default {
   preview: '現在有効',
   previewNone: '祝日なし',
   previewNext: '次回：{name}（{date}）',
+  anniversaryTitle: '周年おめでとう',
+  anniversaryDesc: 'この1年のゲームプレイを振り返る',
   overrideConfirm:
     '祝日テーマはカスタム配色を上書きし、祝日終了後に自動的に復元します。続行しますか？',
   names: {

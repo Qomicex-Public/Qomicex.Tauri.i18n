@@ -24,6 +24,7 @@ import gameLog from './gameLog'
 import deepLink from './deepLink'
 import compliance from './compliance'
 import festival from './festival'
+import yearReview from './yearReview'
 import type { TranslationSchema } from '../types'
 
 export default {
@@ -49,4 +50,5 @@ export default {
   deepLink,
   compliance,
   festival,
+  yearReview,
 } satisfies TranslationSchema

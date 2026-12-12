@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Qomicex Public
+﻿// Copyright (c) 2026 Qomicex Public
 // SPDX-License-Identifier: MIT
 
 export default {
@@ -14,6 +14,8 @@ export default {
   previewNone: '暂无节日',
   previewNext: '下次：{name}（{date}）',
   overrideConfirm: '节日主题会覆盖你的自定义配色，节日结束后自动恢复。是否继续？',
+  anniversaryTitle: '周年快乐',
+  anniversaryDesc: '看看这一年的游戏时光',
   names: {
     'anniversary-1': '一周年',
     'new-year': '元旦',

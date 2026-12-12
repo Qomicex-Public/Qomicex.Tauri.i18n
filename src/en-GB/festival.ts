@@ -13,6 +13,8 @@ export default {
   preview: 'Currently Active',
   previewNone: 'No festival',
   previewNext: 'Next: {name} ({date})',
+  anniversaryTitle: 'Happy Anniversary',
+  anniversaryDesc: 'Look back at your year in gaming',
   overrideConfirm:
     'Festival themes override your custom colours and restore them automatically after the festival ends. Continue?',
   names: {
