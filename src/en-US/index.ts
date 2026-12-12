@@ -23,6 +23,7 @@ import wizard from './wizard'
 import gameLog from './gameLog'
 import deepLink from './deepLink'
 import compliance from './compliance'
+import festival from './festival'
 import type { TranslationSchema } from '../types'
 
 export default {
@@ -47,4 +48,5 @@ export default {
   gameLog,
   deepLink,
   compliance,
+  festival,
 } satisfies TranslationSchema

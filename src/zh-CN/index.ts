@@ -23,6 +23,7 @@ import wizard from './wizard'
 import gameLog from './gameLog'
 import deepLink from './deepLink'
 import compliance from './compliance'
+import festival from './festival'
 
 export default {
   common,
@@ -46,4 +47,5 @@ export default {
   gameLog,
   deepLink,
   compliance,
+  festival,
 }
