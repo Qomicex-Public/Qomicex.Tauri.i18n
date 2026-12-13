@@ -44,6 +44,10 @@ export default {
   },
   saved: 'Settings saved',
   appearance: {
+    sidebarStyle: 'Sidebar style',
+    sidebarStyleDesc: 'Capsule keeps a fixed icon rail; Classic can expand to show labels.',
+    sidebarStyleCapsule: 'Capsule',
+    sidebarStyleClassic: 'Classic',
     sidebarOrder: 'Sidebar order',
     sidebarOrderDesc: 'Drag to reorder navigation items. Plugin entries default to the end but can be moved anywhere.',
     sidebarOrderReset: 'Reset',

@@ -44,6 +44,10 @@ export default {
   },
   saved: '設定已儲存',
   appearance: {
+    sidebarStyle: '側邊欄樣式',
+    sidebarStyleDesc: '膠囊為固定圖示欄；經典可展開顯示文字（原樣式）。',
+    sidebarStyleCapsule: '膠囊',
+    sidebarStyleClassic: '經典',
     sidebarOrder: '側邊欄順序',
     sidebarOrderDesc: '拖動調整導覽項目順序；外掛入口預設排在末尾，也可以拖到前面。',
     sidebarOrderReset: '恢復預設',

@@ -44,6 +44,10 @@ export default {
   },
   saved: '设置已保存',
   appearance: {
+    sidebarStyle: '侧边栏样式',
+    sidebarStyleDesc: '胶囊为固定图标栏；经典可展开显示文字（原样式）。',
+    sidebarStyleCapsule: '胶囊',
+    sidebarStyleClassic: '经典',
     sidebarOrder: '侧边栏顺序',
     sidebarOrderDesc: '拖动调整导航项顺序；插件入口默认排在末尾，也可以拖到前面。',
     sidebarOrderReset: '恢复默认',
