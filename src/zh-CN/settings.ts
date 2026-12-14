@@ -768,5 +768,11 @@ export default {
     sponsorsEmpty: '暂时还没有赞助者',
     sponsorsFailed: '赞助者列表加载失败',
     sponsorsAmount: '累计 {amount}',
+    renderer: '渲染器',
+    rendererId: '渲染器 ID',
+    rendererVersion: '版本',
+    rendererLicense: '许可证',
+    rendererSource: '来源',
+    rendererNotInstalled: '未安装',
   },
 } as const

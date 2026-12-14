@@ -770,5 +770,11 @@ export default {
     sponsorsEmpty: 'まだスポンサーはいません',
     sponsorsFailed: 'スポンサー一覧の読み込みに失敗しました',
     sponsorsAmount: '累計 {amount}',
+    renderer: 'レンダラー',
+    rendererId: 'レンダラー ID',
+    rendererVersion: 'バージョン',
+    rendererLicense: 'ライセンス',
+    rendererSource: 'ソース',
+    rendererNotInstalled: '未インストール',
   },
 } as const

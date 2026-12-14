@@ -770,5 +770,11 @@ export default {
     sponsorsEmpty: 'Пока нет спонсоров',
     sponsorsFailed: 'Не удалось загрузить список спонсоров',
     sponsorsAmount: 'Всего {amount}',
+    renderer: 'Рендерер',
+    rendererId: 'ID рендерера',
+    rendererVersion: 'Версия',
+    rendererLicense: 'Лицензия',
+    rendererSource: 'Источник',
+    rendererNotInstalled: 'Не установлен',
   },
 } as const
