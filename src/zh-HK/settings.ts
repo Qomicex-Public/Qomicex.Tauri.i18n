@@ -769,5 +769,11 @@ export default {
     sponsorsEmpty: '暫時還沒有贊助者',
     sponsorsFailed: '贊助者列表載入失敗',
     sponsorsAmount: '累計 {amount}',
+    renderer: '渲染器',
+    rendererId: '渲染器 ID',
+    rendererVersion: '版本',
+    rendererLicense: '許可證',
+    rendererSource: '來源',
+    rendererNotInstalled: '未安裝',
   },
 } as const

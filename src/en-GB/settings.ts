@@ -770,5 +770,11 @@ export default {
     sponsorsEmpty: 'No sponsors yet',
     sponsorsFailed: 'Failed to load sponsors',
     sponsorsAmount: 'Total {amount}',
+    renderer: 'Renderer',
+    rendererId: 'Renderer ID',
+    rendererVersion: 'Version',
+    rendererLicense: 'Licence',
+    rendererSource: 'Source',
+    rendererNotInstalled: 'Not installed',
   },
 } as const
