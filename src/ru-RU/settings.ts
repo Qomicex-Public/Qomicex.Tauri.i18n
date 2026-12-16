@@ -44,6 +44,10 @@ export default {
   },
   saved: 'Настройки сохранены',
   appearance: {
+    sidebarStyle: 'Стиль боковой панели',
+    sidebarStyleDesc: 'Capsule — фиксированная панель иконок; Classic — разворачивается с подписями.',
+    sidebarStyleCapsule: 'Capsule',
+    sidebarStyleClassic: 'Classic',
     sidebarOrder: 'Порядок боковой панели',
     sidebarOrderDesc: 'Перетащите, чтобы изменить порядок навигации. Пункты плагинов по умолчанию в конце, но их можно переместить.',
     sidebarOrderReset: 'Сбросить',

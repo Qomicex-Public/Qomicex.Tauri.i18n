@@ -44,6 +44,10 @@ export default {
   },
   saved: '設定を保存しました',
   appearance: {
+    sidebarStyle: 'サイドバーのスタイル',
+    sidebarStyleDesc: 'カプセルは固定アイコンバーです。クラシックは展開してラベルを表示できます。',
+    sidebarStyleCapsule: 'カプセル',
+    sidebarStyleClassic: 'クラシック',
     sidebarOrder: 'サイドバーの順序',
     sidebarOrderDesc: 'ドラッグしてナビゲーション項目を並べ替えます。プラグイン項目は既定で末尾に表示されますが、前に移動できます。',
     sidebarOrderReset: '既定に戻す',
