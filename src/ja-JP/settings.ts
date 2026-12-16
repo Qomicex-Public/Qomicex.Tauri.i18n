@@ -691,6 +691,16 @@ export default {
     },
   },
 
+  androidRenderer: {
+    title: 'Android レンダラー',
+    renderer: 'レンダラー',
+    rendererDesc: 'Minecraft が使用する OpenGL レンダラーを選択します。起動時に選択したレンダラーを自動でダウンロードして検証します。',
+    resolutionScale: '解像度スケール',
+    resolutionScaleDesc: 'GPU 負荷を下げるためゲームの描画解像度を下げます。100% は画面のネイティブ解像度です。',
+    maxFrameRate: 'ゲームの最大フレームレート',
+    maxFrameRateDesc: '起動時にゲームの maxFps 設定へ書き込んでフレームレートを制限します。無制限ではゲーム内設定を変更しません。',
+    unlimited: '無制限',
+  },
   about: {
     aboutApp: '{name} について',
     beta: 'ベータ版',

@@ -690,6 +690,16 @@ export default {
     },
   },
 
+  androidRenderer: {
+    title: 'Android renderer',
+    renderer: 'Renderer',
+    rendererDesc: 'Choose the OpenGL renderer Minecraft uses. The selected renderer is downloaded and verified at launch when needed.',
+    resolutionScale: 'Resolution scale',
+    resolutionScaleDesc: 'Lower the game render resolution to reduce GPU load; 100% uses the native screen resolution.',
+    maxFrameRate: 'Game frame rate cap',
+    maxFrameRateDesc: 'Limits the game frame rate by writing maxFps to options.txt at launch; Unlimited leaves the in-game setting unchanged.',
+    unlimited: 'Unlimited',
+  },
   about: {
     aboutApp: 'About {name}',
     beta: 'Beta',

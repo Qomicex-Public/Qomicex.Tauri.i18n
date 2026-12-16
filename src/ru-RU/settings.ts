@@ -691,6 +691,16 @@ export default {
     },
   },
 
+  androidRenderer: {
+    title: 'Рендерер Android',
+    renderer: 'Рендерер',
+    rendererDesc: 'Выберите OpenGL-рендерер для Minecraft. При запуске выбранный рендерер автоматически загружается и проверяется.',
+    resolutionScale: 'Масштаб разрешения',
+    resolutionScaleDesc: 'Снижает разрешение рендеринга игры, чтобы уменьшить нагрузку на GPU; 100% — нативное разрешение экрана.',
+    maxFrameRate: 'Ограничение FPS игры',
+    maxFrameRateDesc: 'Ограничивает частоту кадров игры, записывая maxFps в options.txt при запуске; «Без ограничения» не меняет настройку в игре.',
+    unlimited: 'Без ограничения',
+  },
   about: {
     aboutApp: 'О программе {name}',
     beta: 'Бета-версия',
