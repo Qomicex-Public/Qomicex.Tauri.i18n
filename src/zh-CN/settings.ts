@@ -685,6 +685,16 @@ export default {
     },
   },
 
+  androidRenderer: {
+    title: 'Android 渲染器',
+    renderer: '渲染器',
+    rendererDesc: '选择 Minecraft 使用的 OpenGL 渲染器；启动时会自动下载并校验所选渲染器。',
+    resolutionScale: '分辨率缩放',
+    resolutionScaleDesc: '降低游戏渲染分辨率以减少 GPU 负担；100% 为屏幕原生分辨率。',
+    maxFrameRate: '游戏帧率上限',
+    maxFrameRateDesc: '限制游戏帧率，启动时写入游戏 maxFps 设置；不限则不修改游戏内设置。',
+    unlimited: '不限',
+  },
   about: {
     aboutApp: '关于 {name}',
     beta: '测试版',
