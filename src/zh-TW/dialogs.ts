@@ -471,6 +471,7 @@ export default {
     translatedConfirm: '此版本為經信雅互聯轉譯的 Fabric 版本，安裝後將由信雅互聯載入',
     otherLoaderConfirm: '此版本為 {loader} 版本，與實例載入器不一致，請確認後再安裝',
     noCompatibleVersions: '目前實例沒有可相容的版本',
+    connectorChanged: '實例的信雅互聯狀態已變化，請重新選擇版本後再安裝',
   },
   // 拖曳安裝
   dropInstall: {

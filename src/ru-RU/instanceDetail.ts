@@ -244,6 +244,7 @@ export default {
     missingDepsInstallFailed: 'Не удалось начать установку: {error}',
     missingDepsStatusPending: 'Ожидает установки',
     missingDepsStatusInstalled: 'Установлено',
+    missingDepsStatusDisabled: 'Отключено',
     missingDepsStatusUnavailable: 'Нет совместимой версии',
     missingDepsStatusLookupFailed: 'Ошибка запроса',
     missingDepsStatusNotFound: 'Не найдено',

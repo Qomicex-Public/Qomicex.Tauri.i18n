@@ -471,6 +471,7 @@ export default {
     translatedConfirm: 'This is a Fabric version loaded via Sinytra Connector after installation.',
     otherLoaderConfirm: 'This is a {loader} version and does not match the instance loader. Confirm before installing.',
     noCompatibleVersions: 'No compatible versions for this instance',
+    connectorChanged: 'The instance Sinytra Connector state changed. Please select a version again.',
   },
   // Drag-and-drop install
   dropInstall: {

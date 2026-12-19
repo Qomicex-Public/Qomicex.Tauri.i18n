@@ -464,6 +464,7 @@ export default {
     translatedConfirm: '该版本为经信雅互联转译的 Fabric 版本，安装后将由信雅互联加载',
     otherLoaderConfirm: '该版本为 {loader} 版本，与实例加载器不一致，请确认后再安装',
     noCompatibleVersions: '当前实例没有可兼容的版本',
+    connectorChanged: '实例的信雅互联状态已变化，请重新选择版本后再安装',
   },
   // 拖拽安装
   dropInstall: {
