@@ -471,6 +471,7 @@ export default {
     translatedConfirm: 'Это версия Fabric, которая после установки будет загружена через Sinytra Connector.',
     otherLoaderConfirm: 'Это версия для {loader}, не совпадающая с загрузчиком экземпляра. Подтвердите установку.',
     noCompatibleVersions: 'Для этого экземпляра нет совместимых версий',
+    connectorChanged: 'Состояние Sinytra Connector в экземпляре изменилось. Выберите версию заново.',
   },
   // Установка перетаскиванием
   dropInstall: {

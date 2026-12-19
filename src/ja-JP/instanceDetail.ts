@@ -244,6 +244,7 @@ export default {
     missingDepsInstallFailed: 'インストールの開始に失敗しました: {error}',
     missingDepsStatusPending: 'インストール予定',
     missingDepsStatusInstalled: 'インストール済み',
+    missingDepsStatusDisabled: '無効',
     missingDepsStatusUnavailable: '互換バージョンなし',
     missingDepsStatusLookupFailed: '取得失敗',
     missingDepsStatusNotFound: '見つかりません',

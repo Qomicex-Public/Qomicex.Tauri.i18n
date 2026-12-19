@@ -244,6 +244,7 @@ export default {
     missingDepsInstallFailed: 'Failed to start install: {error}',
     missingDepsStatusPending: 'Pending',
     missingDepsStatusInstalled: 'Installed',
+    missingDepsStatusDisabled: 'Disabled',
     missingDepsStatusUnavailable: 'No compatible version',
     missingDepsStatusLookupFailed: 'Lookup failed',
     missingDepsStatusNotFound: 'Not found',

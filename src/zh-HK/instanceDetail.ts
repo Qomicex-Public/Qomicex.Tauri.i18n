@@ -244,6 +244,7 @@ export default {
     missingDepsInstallFailed: '啟動安裝失敗：{error}',
     missingDepsStatusPending: '待安裝',
     missingDepsStatusInstalled: '已安裝',
+    missingDepsStatusDisabled: '已停用',
     missingDepsStatusUnavailable: '無相容版本',
     missingDepsStatusLookupFailed: '查詢失敗',
     missingDepsStatusNotFound: '未找到',

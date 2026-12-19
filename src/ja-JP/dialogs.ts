@@ -471,6 +471,7 @@ export default {
     translatedConfirm: 'このバージョンは Sinytra Connector を介して読み込まれる Fabric バージョンです',
     otherLoaderConfirm: 'このバージョンは {loader} 用で、インスタンスのローダーと一致しません。確認してからインストールしてください',
     noCompatibleVersions: 'このインスタンスに互換性のあるバージョンがありません',
+    connectorChanged: 'インスタンスの Sinytra Connector 状態が変更されました。バージョンを再選択してください',
   },
   // ドラッグ＆ドロップインストール
   dropInstall: {
