@@ -465,6 +465,12 @@ export default {
     installingWithName: 'Downloading {name} ({step}/{total})',
     installedDone: 'Install complete: {name}',
     addedToDownloadCenter: 'Added to download center',
+    fallbackNotice: 'No versions available for this instance loader. Showing versions for other loaders; select one manually.',
+    connectorNotice: 'Sinytra Connector detected. Showing Fabric versions that will be loaded via Sinytra Connector; select one manually.',
+    translatedBadge: 'Sinytra Connector',
+    translatedConfirm: 'This is a Fabric version loaded via Sinytra Connector after installation.',
+    otherLoaderConfirm: 'This is a {loader} version and does not match the instance loader. Confirm before installing.',
+    noCompatibleVersions: 'No compatible versions for this instance',
   },
   // Drag-and-drop install
   dropInstall: {

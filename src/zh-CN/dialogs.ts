@@ -458,6 +458,12 @@ export default {
     installingWithName: '正在下载 {name} ({step}/{total})',
     installedDone: '安装完成：{name}',
     addedToDownloadCenter: '已加入下载中心',
+    fallbackNotice: '当前实例加载器下没有可用版本，以下为其他加载器版本，请手动选择',
+    connectorNotice: '检测到信雅互联（Sinytra Connector），以下为经其转译的 Fabric 版本，请手动选择',
+    translatedBadge: '信雅互联转译',
+    translatedConfirm: '该版本为经信雅互联转译的 Fabric 版本，安装后将由信雅互联加载',
+    otherLoaderConfirm: '该版本为 {loader} 版本，与实例加载器不一致，请确认后再安装',
+    noCompatibleVersions: '当前实例没有可兼容的版本',
   },
   // 拖拽安装
   dropInstall: {

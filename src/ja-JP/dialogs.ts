@@ -465,6 +465,12 @@ export default {
     installingWithName: '{name} をダウンロード中 ({step}/{total})',
     installedDone: 'インストール完了: {name}',
     addedToDownloadCenter: 'ダウンロードセンターに追加しました',
+    fallbackNotice: '現在のインスタンスのローダーに利用可能なバージョンがありません。他のローダーのバージョンを表示しています。手動で選択してください',
+    connectorNotice: 'Sinytra Connector を検出しました。以下は Sinytra Connector 経由で読み込まれる Fabric バージョンです。手動で選択してください',
+    translatedBadge: 'Sinytra Connector 翻訳',
+    translatedConfirm: 'このバージョンは Sinytra Connector を介して読み込まれる Fabric バージョンです',
+    otherLoaderConfirm: 'このバージョンは {loader} 用で、インスタンスのローダーと一致しません。確認してからインストールしてください',
+    noCompatibleVersions: 'このインスタンスに互換性のあるバージョンがありません',
   },
   // ドラッグ＆ドロップインストール
   dropInstall: {
