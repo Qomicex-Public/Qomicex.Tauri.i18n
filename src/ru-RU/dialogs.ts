@@ -465,6 +465,12 @@ export default {
     installingWithName: 'Загрузка {name} ({step}/{total})',
     installedDone: 'Установлено: {name}',
     addedToDownloadCenter: 'Добавлено в центр загрузок',
+    fallbackNotice: 'Для загрузчика этого экземпляра нет доступных версий. Показаны версии для других загрузчиков — выберите вручную.',
+    connectorNotice: 'Обнаружен Sinytra Connector. Показаны версии Fabric, которые будут загружены через Sinytra Connector — выберите вручную.',
+    translatedBadge: 'Sinytra Connector',
+    translatedConfirm: 'Это версия Fabric, которая после установки будет загружена через Sinytra Connector.',
+    otherLoaderConfirm: 'Это версия для {loader}, не совпадающая с загрузчиком экземпляра. Подтвердите установку.',
+    noCompatibleVersions: 'Для этого экземпляра нет совместимых версий',
   },
   // Установка перетаскиванием
   dropInstall: {

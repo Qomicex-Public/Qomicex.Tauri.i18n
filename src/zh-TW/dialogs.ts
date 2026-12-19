@@ -465,6 +465,12 @@ export default {
     installingWithName: '正在下載 {name} ({step}/{total})',
     installedDone: '安裝完成：{name}',
     addedToDownloadCenter: '已加入下載中心',
+    fallbackNotice: '目前實例載入器下沒有可用版本，以下為其他載入器版本，請手動選擇',
+    connectorNotice: '偵測到信雅互聯（Sinytra Connector），以下為經其轉譯的 Fabric 版本，請手動選擇',
+    translatedBadge: '信雅互聯轉譯',
+    translatedConfirm: '此版本為經信雅互聯轉譯的 Fabric 版本，安裝後將由信雅互聯載入',
+    otherLoaderConfirm: '此版本為 {loader} 版本，與實例載入器不一致，請確認後再安裝',
+    noCompatibleVersions: '目前實例沒有可相容的版本',
   },
   // 拖曳安裝
   dropInstall: {
