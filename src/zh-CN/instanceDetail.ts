@@ -245,6 +245,7 @@ export default {
     missingDepsStatusPending: '待安装',
     missingDepsStatusInstalled: '已安装',
     missingDepsStatusUnavailable: '无兼容版本',
+    missingDepsStatusLookupFailed: '查询失败',
     missingDepsStatusNotFound: '未找到',
     missingDepsVersionRange: '要求 {range}',
     findDependency: '去下载前置',

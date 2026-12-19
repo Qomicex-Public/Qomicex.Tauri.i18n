@@ -245,6 +245,7 @@ export default {
     missingDepsStatusPending: 'Pending',
     missingDepsStatusInstalled: 'Installed',
     missingDepsStatusUnavailable: 'No compatible version',
+    missingDepsStatusLookupFailed: 'Lookup failed',
     missingDepsStatusNotFound: 'Not found',
     missingDepsVersionRange: 'Requires {range}',
     findDependency: 'Download dependency',
