@@ -245,6 +245,7 @@ export default {
     missingDepsStatusPending: 'インストール予定',
     missingDepsStatusInstalled: 'インストール済み',
     missingDepsStatusUnavailable: '互換バージョンなし',
+    missingDepsStatusLookupFailed: '取得失敗',
     missingDepsStatusNotFound: '見つかりません',
     missingDepsVersionRange: '要件 {range}',
     findDependency: '前提Modをダウンロード',

@@ -245,6 +245,7 @@ export default {
     missingDepsStatusPending: 'Ожидает установки',
     missingDepsStatusInstalled: 'Установлено',
     missingDepsStatusUnavailable: 'Нет совместимой версии',
+    missingDepsStatusLookupFailed: 'Ошибка запроса',
     missingDepsStatusNotFound: 'Не найдено',
     missingDepsVersionRange: 'Требуется {range}',
     findDependency: 'Скачать зависимость',
