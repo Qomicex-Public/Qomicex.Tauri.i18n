@@ -226,7 +226,7 @@ export default {
     bingApiKeyPlaceholder: 'Enter your Azure Translator API Key',
     bingApiKeyDesc: 'Create a Translator resource in Azure Portal to get a Key; the region must be set to global',
     downloadTimeout: 'Download timeout (seconds)',
-    downloadTimeoutDesc: 'A file with no response for longer than this is retried automatically (0=no timeout, 1-120 seconds)',
+    downloadTimeoutDesc: 'Waiting longer than this for a file response triggers an automatic retry (0=use default 60 seconds, 1-120 seconds)',
     enableHttp3: 'Enable HTTP/3 file downloads (experimental)',
     enableHttp3Desc: 'When enabled, downloads prefer HTTP/3 and automatically fall back to HTTP/2 if the server does not support it; when disabled, downloads use HTTP/2 only',
     http1Parallel: 'Force HTTP/1.1 parallel connections',
