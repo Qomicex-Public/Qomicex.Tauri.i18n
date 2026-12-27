@@ -416,6 +416,8 @@ export default {
     resetDone: 'リセットしました',
   },
   gamesettings: {
+    graphicsBackend: '描画バックエンド',
+    graphicsBackendDefault: 'ゲームのデフォルト',
     search: '設定項目を検索...',
     noMatch: '一致する設定項目がありません',
     empty: 'ゲーム設定がありません',

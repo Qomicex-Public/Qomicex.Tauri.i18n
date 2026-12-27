@@ -416,6 +416,8 @@ export default {
     resetDone: 'Сброшено',
   },
   gamesettings: {
+    graphicsBackend: 'Бэкенд рендеринга',
+    graphicsBackendDefault: 'По умолчанию в игре',
     search: 'Поиск параметров…',
     noMatch: 'Нет подходящих параметров',
     empty: 'Нет настроек игры',
