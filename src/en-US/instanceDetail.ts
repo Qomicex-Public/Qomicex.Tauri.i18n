@@ -416,6 +416,8 @@ export default {
     resetDone: 'Reset',
   },
   gamesettings: {
+    graphicsBackend: 'Rendering backend',
+    graphicsBackendDefault: 'Game default',
     search: 'Search settings...',
     noMatch: 'No matching settings',
     empty: 'No game settings',

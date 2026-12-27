@@ -14,7 +14,7 @@
   "darknessEffectScale": "darknessEffectScale",
   "glintSpeed": "glintSpeed",
   "glintStrength": "glintStrength",
-  "preferredGraphicsBackend": "preferredGraphicsBackend",
+  "preferredGraphicsBackend": "Selects the preferred graphics API for rendering. Changes take effect after restarting the game.",
   "graphicsPreset": "graphicsPreset",
   "prioritizeChunkUpdates": "prioritizeChunkUpdates",
   "fullscreen": "fullscreen",

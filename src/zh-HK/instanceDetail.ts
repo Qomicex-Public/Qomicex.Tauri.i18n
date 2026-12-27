@@ -416,6 +416,8 @@ export default {
     resetDone: '已重置',
   },
   gamesettings: {
+    graphicsBackend: '渲染後端',
+    graphicsBackendDefault: '遊戲預設',
     search: '搜尋設定項...',
     noMatch: '無匹配設定項',
     empty: '暫無遊戲設定',
