@@ -61,6 +61,8 @@ export default {
   instanceName: 'Instance name',
   instanceNamePlaceholder: 'Enter instance name...',
   gameVersion: 'Game version',
+  gridView: 'Grid view',
+  listView: 'List view',
   loader: 'Mod loader',
   loaderPlaceholder: 'Select loader',
   noneVanilla: 'None (pure vanilla)',

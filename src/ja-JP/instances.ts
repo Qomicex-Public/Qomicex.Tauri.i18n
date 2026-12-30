@@ -61,6 +61,8 @@ export default {
   instanceName: 'インスタンス名',
   instanceNamePlaceholder: 'インスタンス名を入力...',
   gameVersion: 'ゲームバージョン',
+  gridView: 'グリッド表示',
+  listView: 'リスト表示',
   loader: 'Modローダー',
   loaderPlaceholder: 'ローダーを選択',
   noneVanilla: 'なし（純正バニラ）',
