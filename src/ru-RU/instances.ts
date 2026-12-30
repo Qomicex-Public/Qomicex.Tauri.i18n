@@ -61,6 +61,8 @@ export default {
   instanceName: 'Название экземпляра',
   instanceNamePlaceholder: 'Введите название экземпляра…',
   gameVersion: 'Версия игры',
+  gridView: 'Сетка',
+  listView: 'Список',
   loader: 'Загрузчик модов',
   loaderPlaceholder: 'Выберите загрузчик',
   noneVanilla: 'Нет (чистая ваниль)',

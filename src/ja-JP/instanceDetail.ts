@@ -359,6 +359,7 @@ export default {
     instanceName: 'インスタンス名',
     instanceIcon: 'インスタンスアイコン',
     defaultIcon: 'デフォルトアイコン',
+    builtinIcons: '内蔵アイコン',
     customIcon: 'カスタムアイコン',
     iconTooLarge: '画像が大きすぎます（最大 2 MB）',
     gameVersion: 'ゲームバージョン',

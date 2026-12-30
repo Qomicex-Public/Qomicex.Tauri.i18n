@@ -61,6 +61,8 @@ export default {
   instanceName: '实例名称',
   instanceNamePlaceholder: '输入实例名称...',
   gameVersion: '游戏版本',
+  gridView: '网格视图',
+  listView: '列表视图',
   loader: '模组加载器',
   loaderPlaceholder: '选择加载器',
   noneVanilla: '无（纯净原版）',

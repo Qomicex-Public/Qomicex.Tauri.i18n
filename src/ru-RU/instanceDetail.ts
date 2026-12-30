@@ -359,6 +359,7 @@ export default {
     instanceName: 'Название экземпляра',
     instanceIcon: 'Иконка экземпляра',
     defaultIcon: 'Иконка по умолчанию',
+    builtinIcons: 'Встроенные иконки',
     customIcon: 'Своя иконка',
     iconTooLarge: 'Изображение слишком большое (макс. 2 МБ)',
     gameVersion: 'Версия игры',

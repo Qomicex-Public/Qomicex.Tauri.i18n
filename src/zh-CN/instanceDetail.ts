@@ -359,6 +359,7 @@ export default {
     instanceName: '实例名称',
     instanceIcon: '实例图标',
     defaultIcon: '默认图标',
+    builtinIcons: '内置图标',
     customIcon: '自定义图标',
     iconTooLarge: '图片过大（最大 2 MB）',
     gameVersion: '游戏版本',
